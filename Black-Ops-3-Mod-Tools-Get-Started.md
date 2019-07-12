@@ -26,6 +26,8 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 ***
 ## Other Useful Links
 * [Mappers United Website (Variety of Info)](https://www.3dmappers.com/)
+* [UGX-Mods Website](https://steamcommunity.com/linkfilter/?url=http://ugx-mods.com/forum/index.php)
+* [ModMe Forums/Wiki/Tools](https://modme.co)
 * [MakeCents Website (Variety of Info)](https://sites.google.com/site/makecentsgaming/home)
 ***
 If you would like to add to these lists please inform IceGrenade on Discord. [ZGC Discord](tinyurl.com/zgcdiscord)
