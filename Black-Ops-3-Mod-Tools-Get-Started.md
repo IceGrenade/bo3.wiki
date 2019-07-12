@@ -17,6 +17,7 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 * [CabCon Modding YouTube Mod Tools Playlist (17 Videos)](https://www.youtube.com/watch?v=ijZBObv4T8c&list=PL5TLSkukrA-ifDQLiX1KYfhHTIA5-ciNE)
 * [LogicalEdits YouTube Mod Tools Playlist](https://www.youtube.com/watch?v=SP-VMhG6s-U&list=PL8ZYWfuOEBcFei3BWho1Bif5dCN4iEUoO)
 * [Mappers United Video Collection (28 Videos)](https://www.3dmappers.com/tutorials-collection/category/14-black-radiant)
+* [Wakka YouTube Mod Tools Playlist (34 Videos)](https://www.youtube.com/watch?v=x8cMkTSgCoI&list=PLsRDR3cRTp1KmXEwBzuv7q2BTHu9wZmvL)
 ***
 ## Discord Groups for the Mod Tools
 * [Black Ops 3 Mod Tools](https://discordapp.com/invite/cp6AVNt)
