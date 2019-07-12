@@ -7,7 +7,6 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 * [ModMe Wiki (Large)](https://wiki.modme.co/wiki/Game-Support-_-Black-Ops-3.html)
 * [UGX-Mods Wiki (Large)](https://confluence.ugx-mods.com/display/UGXMODS/UGX-Mods+Wiki)
 * [Official Black Ops 3 Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=770558798)
-* [MakeCents Wiki Website](https://sites.google.com/site/makecentsgaming/home)
 
 ## Video Learning Archive for Mod Tools Tutorials
 * [IceGrenade YouTube Mod Tools Playlist (57 Videos)](https://www.youtube.com/watch?v=kuFJfrmC0TQ&list=PLJUw4s6xsIa6IUFXryOTk0y6maz3luh77)
@@ -16,9 +15,14 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 * [Smoenybfan YouTube Mod Tools Playlist (58 Videos)](https://www.youtube.com/watch?v=XaNMkZfm2Xs&list=PLTT8FSwdx0DQETJaP6YxNAAJ5mBek2MMB)
 * [UpTownPapi25 YouTube Mod Tools Playlist (51 Videos)](https://www.youtube.com/watch?v=lsM6zXcjWHg&list=PL2stfqrE_jkHz050mFt1_zBptvYxpkHhi)
 * [CabCon Modding YouTube Mod Tools Playlist (17 Videos)](https://www.youtube.com/watch?v=ijZBObv4T8c&list=PL5TLSkukrA-ifDQLiX1KYfhHTIA5-ciNE)
+* [Mappers United Video Collection (28 Videos)](https://www.3dmappers.com/tutorials-collection/category/14-black-radiant)
 
 Discord Groups for the Mod Tools
 * [Black Ops 3 Mod Tools](https://discordapp.com/invite/cp6AVNt)
 * [Zombie Gaming Community (ZGC) Mod Tools](https://tinyurl.com/zgcdiscord)
+
+Other Useful Links
+* [Mappers United Website (Variety of Info)](https://www.3dmappers.com/)
+* [MakeCents Website (Variety of Info)](https://sites.google.com/site/makecentsgaming/home)
 
 If you would like to add to these lists please inform IceGrenade on Discord. [ZGC Discord](tinyurl.com/zgcdiscord)
