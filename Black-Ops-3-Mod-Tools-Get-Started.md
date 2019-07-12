@@ -6,6 +6,7 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 * [Zeroy Wiki (Large)](https://wiki.zeroy.com/index.php?title=CODBO3): 
 * [ModMe Wiki (Large)](https://wiki.modme.co/wiki/Game-Support-_-Black-Ops-3.html):
 * [UGX-Mods Wiki (Large)](https://confluence.ugx-mods.com/display/UGXMODS/UGX-Mods+Wiki):
+* [Official Black Ops 3 Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=770558798):
 
 ## Video Learning Archive for Mod Tools Tutorials
 * [IceGrenade YouTube Mod Tools Playlist (57 Videos)](https://www.youtube.com/watch?v=kuFJfrmC0TQ&list=PLJUw4s6xsIa6IUFXryOTk0y6maz3luh77):
