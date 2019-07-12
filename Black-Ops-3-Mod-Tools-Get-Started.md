@@ -1,4 +1,4 @@
-Welcome to the Black Ops 3 Mod Tools Wiki/Tutorial List!
+Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 
 ## Black Ops 3 Wiki's
 * [Reddit Super Mod Guide (Massive)](https://www.reddit.com/r/CODZombies/comments/58nbvq/black_ops_3_mod_tools_super_guide/): 
