@@ -26,6 +26,15 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 * [Black Ops 3 Mod Tools](https://discordapp.com/invite/cp6AVNt)
 * [Zombie Gaming Community (ZGC) Mod Tools](https://tinyurl.com/zgcdiscord)
 ***
+## Useful Third-party Tools for Mod Tools
+* [Audacity - Making/Editing Sounds](https://www.audacityteam.org/download/)
+* [Sublime - Text Editor for GSC Scripting](https://download.sublimetext.com/Sublime%20Text%20Build%203207%20x64%20Setup.exe)
+* [Paint.net - Suitable Image Editor](https://www.dotpdn.com/downloads/pdn.html)
+* [Greyhound - COD Asset Extractor](https://github.com/Scobalula/Greyhound/releases)
+* [MEGA.NZ - Online Cloud Storage](https://mega.nz/)
+* [7zip - Working with Archives](https://www.7-zip.org/download.html)
+* [Gyazo - Record GIF/JPG Screen captures](https://gyazo.com/download?dl=now&lang=en)
+***
 ## Other Useful Links
 * [Mappers United Website (Variety of Info)](https://www.3dmappers.com/)
 * [UGX-Mods Website](https://steamcommunity.com/linkfilter/?url=http://ugx-mods.com/forum/index.php)
