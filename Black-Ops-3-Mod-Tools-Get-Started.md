@@ -18,11 +18,11 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 * [LogicalEdits YouTube Mod Tools Playlist](https://www.youtube.com/watch?v=SP-VMhG6s-U&list=PL8ZYWfuOEBcFei3BWho1Bif5dCN4iEUoO)
 * [Mappers United Video Collection (28 Videos)](https://www.3dmappers.com/tutorials-collection/category/14-black-radiant)
 
-Discord Groups for the Mod Tools
+##Discord Groups for the Mod Tools
 * [Black Ops 3 Mod Tools](https://discordapp.com/invite/cp6AVNt)
 * [Zombie Gaming Community (ZGC) Mod Tools](https://tinyurl.com/zgcdiscord)
 
-Other Useful Links
+##Other Useful Links
 * [Mappers United Website (Variety of Info)](https://www.3dmappers.com/)
 * [MakeCents Website (Variety of Info)](https://sites.google.com/site/makecentsgaming/home)
 
