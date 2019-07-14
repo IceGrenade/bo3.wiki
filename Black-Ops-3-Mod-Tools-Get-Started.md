@@ -33,7 +33,8 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 * [Greyhound - COD Asset Extractor](https://github.com/Scobalula/Greyhound/releases)
 * [MEGA.NZ - Online Cloud Storage](https://mega.nz/)
 * [7zip - Working with Archives](https://www.7-zip.org/download.html)
-* [Gyazo - Record GIF/JPG Screen captures](https://gyazo.com/download?dl=now&lang=en)
+* [Gyazo - Easily Record GIF/JPG Screen captures](https://gyazo.com/download?dl=now&lang=en)
+* [ShareX - Alternative to Gyazo, more features](https://getsharex.com/)
 * [CoDMayaTools - Maya Export in Bo3 format](https://github.com/LunaRyuko/CoDMayaTools/releases/download/2.9/CoDMayaTools-2.9.0.zip)
 ***
 ## Other Useful Links
