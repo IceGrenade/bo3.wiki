@@ -22,6 +22,8 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 * [MadGaz YouTube Mod Tools Playlist ---------------------(8 Videos)](https://www.youtube.com/watch?v=XaNMkZfm2Xs&list=PLriKbJqfh9q9W_r5kTJ6h4dL9PphYezFh)
 * [Verk0 YouTube Mod Tools Playlist ------------------------(5 Videos)](https://www.youtube.com/watch?v=hPweAEu8zJY&list=PLYAF4YwatlpU47HOddWaEPJlQt3yjoNtY)
 * [Program115 YouTube Mod Tools Playlist -----------------(34 Videos)](https://www.youtube.com/watch?v=_4BqGkGAHiU&list=PL1rMfOFuHfbNymLALGLkZlqdbWHGiKD_K)
+* [CraftDAnimations -----------------(57 Videos)](https://www.youtube.com/watch?v=e0WQs1Svv_M&list=PLfpvuX1zDKKSuTXs6Ixfuk1nJWG__Mv4o)
+
 ***
 ## Discord Groups for the Mod Tools
 * [Black Ops 3 Mod Tools](https://discordapp.com/invite/cp6AVNt)
