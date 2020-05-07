@@ -173,162 +173,100 @@ Installing Mod Tools
 - [Custom Fonts](https://www.youtube.com/watch?v=2YZqOjwR6sU)
 - [Custom View Legs](https://www.youtube.com/watch?v=7Dmj8Ix5-5s)
 - [Waving Flag](https://www.youtube.com/watch?v=wREUQgcWF5g)
-- [Video Playing](https://www.youtube.com/watch?v=QakZsnmVD1w) // Madgaz: Use HANDLEBREAK (free tool) for MKV converting and remove the audio, play it separate in script)
+- [Video Playing](https://www.youtube.com/watch?v=QakZsnmVD1w) // HANDLEBREAK for MKV converting and remove the audio, play it separate in script)
 
 **Finishing Touches**
 
-- [Overall Ending Lighting - Lookup/Look Up Table (LUT)](https://www.youtube.com/watch?v=qdMpt3lpFic)
+- [Overall Ending Lighting - Lookup/Look Up Table (LUT)](https://www.youtube.com/watch?v=p6iXtx50bxI)[Alternative](https://www.youtube.com/watch?v=qdMpt3lpFic)
 - [Custom Loading &amp; Mission Briefing Screen](https://www.youtube.com/watch?v=NcPNAU6pd18)
-
-![](RackMultipart20200507-4-12m1sbd_html_cb55ddb5edd60516.gif)
 
 **Radiant Black - Keyboard Shortcuts (from Byte on Discord, some extras added by myself and suggestions)**
 
 **XY View Window**
 
 ` - Grid .5
-
 1 - Grid 1
-
 2 - Grid 2
-
 3 - Grid 4
-
 4 - Grid 8
-
 5 - Grid 16
-
 6 - Grid 32
-
 7 - Grid 64
-
 8 - Grid 128
-
 9 - Grid 246
 
 [ - Smaller Grid
-
 ] - Bigger Grid
 
 LeftClick (Hold and Drag) - Draw Brush
-
 RightClick - Context Option Menu
-
 RightClick (Hold and Drag) Move Grid Position
-
 Scroll Wheel - Zoom In/Out
 
 Insert - Zoom Out
-
 Delete - Zoom In
-
 Ctrl-Tab - Swap between XY, YZ, etc views
 
-Camera
+**Camera**
 
 RightClick - Context Options Menu
-
 RightClick (Hold and Drag) - Move Around
-
 RightClick (Hold) MouseWheel - Forward Backwards
-
 Ctrl-RightClick (Hold and Drag) - Move Up Down Left Right
-
 Ctrl-Shift-RightClick (Hold and Drag) Look Around
-
 Shift-Alt-RightClick (Hold and Drag) - Select Multiple
-
 End - Fix Camera Position
-
 Shift-LeftClick - Select Object (Drag To Select Multiple)
-
 Ctrl-Shift-LeftClick - Select Object Face (Drag To Select Multiple)
-
 Middle Mouse - Apply Texture Clicked on To Selected Object
-
+Best to use a combination of right click hold + ctrl and shift to move but you can move with the keyboard also:
 A - Pivot Up
-
 Z - Pivot Down
-
 D - Go Up
-
 C - Go Down
-
 , - Move Left
-
 . - Move Right
-
 Page Up - Move Up More
-
 Page Down - Move Down More
-
 Arrow Up - Move Forward
-
 Arrow Down - Move Backwards
-
 Arrow Left - Pivot Left
+Arrow Right - Pivot Right
 
-Arrow Righ - Pivot Right
-
-Misc
-
+**Misc**
 I - Select All
-
 H - Hide
-
 Shift H - Unhide
-
 Space - Duplicate Selected
-
 J - Toggle Wire Frame On Selected Object
-
 X - Cutting
-
 V - Show Vertexes on Selected Object
-
 (- numbpad ) Move Selected Object Down Grid
-
 (+ numpad) Move Selected Object Up Grid
-
 Ctrl-Z - Undo
-
 Esc - Deselect Everything
-
 Ctrl-Shift-A - Subdivide patch
-
 W (with two vertices selected) - Weld Vertices
-
 Ctrl-Shift-X - Unweld Vertices
-
 Ctrl-I - Invert Texture
 
-Windows
+**Windows**
 
 B - Entity Browser
-
 F - Filter Window
-
 G - gVertex Color/Alpha Editing
-
 K - Brings Up Colors on Selected Object
-
 L - Layers
-
 M - Models
-
 N - Entity Info
-
 O - Output
-
 P - Preferences
-
 S - Surface Inspector
-
 T - Textures
-
 Y - Advanced Patch Editing Options
 
-![](RackMultipart20200507-4-12m1sbd_html_cb55ddb5edd60516.gif)
+You can find all keybinds in the Key Binding Window with Ctrl+K, either type in a cmd or action to find it, then you can set it to what you like, or enable the edit mode and drag out buttons into your radiant interface!
+See a full tutorial on keybinds [IceGrenade Keybind Master Video](https://www.youtube.com/watch?v=TFK5pxKNVUU)
 
 Additional Support with Modding
 
