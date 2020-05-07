@@ -112,7 +112,6 @@ Installing Mod Tools
 - [Weather Grimes and Local Wind](https://www.youtube.com/watch?v=NArE3iFohP4)
 
 **Mapping &amp; Scripting - Gameplay Objects**
-
 - [Setting Up Sublime for GSC](https://www.youtube.com/watch?v=vFr9DFstF9w) if you script using sublime.
 - [Scripting Text Tutorial](http://ugx-mods.com/forum/.php/topic,14198.0.html) // [Scripting To Radiant, Shootable EE Reusable Code Demo Video](https://www.youtube.com/watch?v=3FxUlSz51K4), [Part 2 - Points Reward and Scripted FX](https://www.youtube.com/watch?v=_NcLyQscJQ8), [Part 3 - Random Target Spawn Locations, Removing Clips, and Sound](https://www.youtube.com/watch?v=mRrjOvdB7zw) // [Basic Scripting Tutorial by IceGrenade](https://www.youtube.com/watch?v=1ahHTW4hhzk)
 - [Different Clips and when to use them](https://www.youtube.com/watch?v=a0qP2ziPN4o) // [Fitting Clips to Objects](https://www.youtube.com/watch?v=DNpDduB1bYE)
@@ -155,7 +154,6 @@ Installing Mod Tools
 - [Fire Trap](https://www.youtube.com/watch?v=7olu5KtyqGI)
 
 **Assets**
-
 - [Introduction to Asset Property Editor](https://www.youtube.com/watch?v=Nti1C1RLZb8)
 - [Creating Textures](https://www.youtube.com/watch?v=bdu0hr-c5Zw) // [Importing Materials/Textures](https://www.youtube.com/watch?v=hNKz2PqPAF4) // [High Quality Textures](https://www.youtube.com/watch?v=yOcrsSVvO4w)
 - [Setup Export2Bin](https://www.youtube.com/watch?v=4CpP0_d1KJs)
@@ -176,100 +174,101 @@ Installing Mod Tools
 - [Video Playing](https://www.youtube.com/watch?v=QakZsnmVD1w) // HANDLEBREAK for MKV converting and remove the audio, play it separate in script)
 
 **Finishing Touches**
-
 - [Overall Ending Lighting - Lookup/Look Up Table (LUT)](https://www.youtube.com/watch?v=p6iXtx50bxI)[Alternative](https://www.youtube.com/watch?v=qdMpt3lpFic)
 - [Custom Loading &amp; Mission Briefing Screen](https://www.youtube.com/watch?v=NcPNAU6pd18)
 
-**Radiant Black - Keyboard Shortcuts (from Byte on Discord, some extras added by myself and suggestions)**
+**Radiant Black - Keyboard Shortcuts**
 
 **XY View Window**
 
-` - Grid .5
-1 - Grid 1
-2 - Grid 2
-3 - Grid 4
-4 - Grid 8
-5 - Grid 16
-6 - Grid 32
-7 - Grid 64
-8 - Grid 128
-9 - Grid 246
+* ` - Grid .5
+* 1 - Grid 1
+* 2 - Grid 2
+* 3 - Grid 4
+* 4 - Grid 8
+* 5 - Grid 16
+* 6 - Grid 32
+* 7 - Grid 64
+* 8 - Grid 128
+* 9 - Grid 246
 
-[ - Smaller Grid
-] - Bigger Grid
+* [ - Smaller Grid
+* ] - Bigger Grid
 
-LeftClick (Hold and Drag) - Draw Brush
-RightClick - Context Option Menu
-RightClick (Hold and Drag) Move Grid Position
-Scroll Wheel - Zoom In/Out
+* LeftClick (Hold and Drag) - Draw Brush
+* RightClick - Context Option Menu
+* RightClick (Hold and Drag) Move Grid Position
+* Scroll Wheel - Zoom In/Out
 
-Insert - Zoom Out
-Delete - Zoom In
-Ctrl-Tab - Swap between XY, YZ, etc views
+* Insert - Zoom Out
+* Delete - Zoom In
+* Ctrl-Tab - Swap between XY, YZ, etc views
 
 **Camera**
 
-RightClick - Context Options Menu
-RightClick (Hold and Drag) - Move Around
-RightClick (Hold) MouseWheel - Forward Backwards
-Ctrl-RightClick (Hold and Drag) - Move Up Down Left Right
-Ctrl-Shift-RightClick (Hold and Drag) Look Around
-Shift-Alt-RightClick (Hold and Drag) - Select Multiple
-End - Fix Camera Position
-Shift-LeftClick - Select Object (Drag To Select Multiple)
-Ctrl-Shift-LeftClick - Select Object Face (Drag To Select Multiple)
-Middle Mouse - Apply Texture Clicked on To Selected Object
-Best to use a combination of right click hold + ctrl and shift to move but you can move with the keyboard also:
-A - Pivot Up
-Z - Pivot Down
-D - Go Up
-C - Go Down
-, - Move Left
-. - Move Right
-Page Up - Move Up More
-Page Down - Move Down More
-Arrow Up - Move Forward
-Arrow Down - Move Backwards
-Arrow Left - Pivot Left
-Arrow Right - Pivot Right
+* RightClick - Context Options Menu
+* RightClick (Hold and Drag) - Move Around
+* RightClick (Hold) MouseWheel - Forward Backwards
+* Ctrl-RightClick (Hold and Drag) - Move Up Down Left Right
+* Ctrl-Shift-RightClick (Hold and Drag) Look Around
+* Shift-Alt-RightClick (Hold and Drag) - Select Multiple
+* End - Fix Camera Position
+* Shift-LeftClick - Select Object (Drag To Select Multiple)
+* Ctrl-Shift-LeftClick - Select Object Face (Drag To Select Multiple)
+* Middle Mouse - Apply Texture Clicked on To Selected Object
+
+It's best to use a combination of right click hold + ctrl and shift to move but you can move with the keyboard:
+
+* A - Pivot Up
+* Z - Pivot Down
+* D - Go Up
+* C - Go Down
+* , - Move Left
+* . - Move Right
+* Page Up - Move Up More
+* Page Down - Move Down More
+* Arrow Up - Move Forward
+* Arrow Down - Move Backwards
+* Arrow Left - Pivot Left
+* Arrow Right - Pivot Right
 
 **Misc**
-I - Select All
-H - Hide
-Shift H - Unhide
-Space - Duplicate Selected
-J - Toggle Wire Frame On Selected Object
-X - Cutting
-V - Show Vertexes on Selected Object
-(- numbpad ) Move Selected Object Down Grid
-(+ numpad) Move Selected Object Up Grid
-Ctrl-Z - Undo
-Esc - Deselect Everything
-Ctrl-Shift-A - Subdivide patch
-W (with two vertices selected) - Weld Vertices
-Ctrl-Shift-X - Unweld Vertices
-Ctrl-I - Invert Texture
+* I - Select All
+* H - Hide
+* Shift H - Unhide
+* Space - Duplicate Selected
+* J - Toggle Wire Frame On Selected Object
+* X - Cutting
+* V - Show Vertexes on Selected Object
+* (- numbpad ) Move Selected Object Down Grid
+* (+ numpad) Move Selected Object Up Grid
+* Ctrl-Z - Undo
+* Esc - Deselect Everything
+* Ctrl-Shift-A - Subdivide patch
+* W (with two vertices selected) - Weld Vertices
+* Ctrl-Shift-X - Unweld Vertices
+* Ctrl-I - Invert Texture
 
 **Windows**
 
-B - Entity Browser
-F - Filter Window
-G - gVertex Color/Alpha Editing
-K - Brings Up Colors on Selected Object
-L - Layers
-M - Models
-N - Entity Info
-O - Output
-P - Preferences
-S - Surface Inspector
-T - Textures
-Y - Advanced Patch Editing Options
+* B - Entity Browser
+* F - Filter Window
+* G - gVertex Color/Alpha Editing
+* K - Brings Up Colors on Selected Object
+* L - Layers
+* M - Models
+* N - Entity Info
+* O - Output
+* P - Preferences
+* S - Surface Inspector
+* T - Textures
+* Y - Advanced Patch Editing Options
 
 You can find all keybinds in the Key Binding Window with Ctrl+K, either type in a cmd or action to find it, then you can set it to what you like, or enable the edit mode and drag out buttons into your radiant interface!
-See a full tutorial on keybinds [IceGrenade Keybind Master Video](https://www.youtube.com/watch?v=TFK5pxKNVUU)
+See a full tutorial on keybinds 
+[IceGrenade Keybind Master Video](https://www.youtube.com/watch?v=TFK5pxKNVUU)
 
 Additional Support with Modding
-
 **YouTube Channels**
 - [IceGrenade](https://www.youtube.com/channel/UCJ_8W98N-a4Ixb0swodTjwA)
 - [UGO/Wakka - BO3 Mod Tools](https://www.youtube.com/channel/UCQOsVNl2EZGyEfpUq6ZbRbg)
