@@ -121,6 +121,7 @@ Installing Mod Tools
   - [Caustic Lighting](https://www.youtube.com/watch?v=GVFqvBVxCPs_)
   - [Changing Skybox/SSI](https://www.youtube.com/watch?v=Q8maE4HjgfY)
   - [Rotating Skybox](https://www.youtube.com/watch?v=F_S_mVl2VLo)
+  - [Lightstates](https://github.com/IceGrenade/bo3/blob/master/wiki/lightstates)
   - **Volumetric Lighting**
     - [Volumetric Lighting](https://www.youtube.com/watch?v=6tNSZxBgsc0)
     - [Alternate Guide](https://www.youtube.com/watch?v=kagBfDBt6ac)
