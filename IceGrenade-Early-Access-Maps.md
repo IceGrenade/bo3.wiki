@@ -1,7 +1,7 @@
 How do some people have early access to IceGrenade maps?
 
 Ice's YouTube Members get Early Access as a Thank you for supporting the channel
-More Information: https://tinyurl.com/early-access-maps
+More Information: https://icegrenade.co.uk/earlyaccess
 
 Release Dates:
 
