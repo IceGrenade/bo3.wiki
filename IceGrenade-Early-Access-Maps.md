@@ -8,7 +8,7 @@ Release Dates:
 * Fall Guys Custom Zombies: 18th September (Now Released!)
 * Lake Side Custom Zombies: 2nd October (Early Access for Members Now Available)
 * Cheese Cube V5 Custom Zombies: 16th October (Early Access for Members Expected 2nd October!)
-* Halo Custom Zombies: 16th October (Unknown Date)
-* Evil Castle Custom Zombies: 16th October (Unknown Date)
+* Halo Custom Zombies: (Unknown Date)
+* Evil Castle Custom Zombies: (Unknown Date)
 
 IceGrenade on YouTube: https://youtube.com/IceGrenade
