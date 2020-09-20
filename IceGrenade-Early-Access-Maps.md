@@ -10,5 +10,6 @@ Release Dates:
 * Cheese Cube V5 Custom Zombies: 16th October (Early Access for Members Expected 2nd October!)
 * Halo Custom Zombies: (Unknown Date)
 * Evil Castle Custom Zombies: (Unknown Date)
+* Goldeneye: (Unknown Date)
 
 IceGrenade on YouTube: https://youtube.com/IceGrenade
