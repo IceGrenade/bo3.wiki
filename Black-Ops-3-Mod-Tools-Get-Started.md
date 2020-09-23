@@ -150,7 +150,6 @@ Installing Mod Tools
 - [Making Zombies Jump over Objects](https://www.youtube.com/watch?v=NfpDHz7p-30) // [Updated Traversal Prefabs](https://www.youtube.com/watch?v=SO3Nr7chn3s) // [Debugging Zombie Pathing](https://www.youtube.com/watch?v=Icenmh6MCIA)
 - [Doors and Debris](https://www.youtube.com/watch?v=FZaaw01xvmA)
 - [Adding Buyable Weapons](https://www.youtube.com/watch?v=hJ_t4Slw0sk) // [Quick Changing Buyables](https://www.youtube.com/watch?v=lvFQnh_zr_M) / [Change wallbuy values](https://www.youtube.com/watch?v=8UfU1AnJSSo) // [Changing weapon attachments](https://www.youtube.com/watch?v=uDFp0lwdneM)
-- Wallbuy 0 Zero Bug Fix [Prevent Restarts making wallbuys broken](https://github.com/IceGrenade/bo3/blob/master/bugfixes/wallbuy0.md) 
 - [Adding Mystery Box Locations](https://www.youtube.com/watch?v=AZcqGJPpSbQ)
 - [Adding Perk Machines](https://www.youtube.com/watch?v=_U37Qeu7OMk) // [Gobblegum](https://www.youtube.com/watch?v=0PQ6F9Q9GUk) // [Change from prone](https://www.youtube.com/watch?v=NWkXr5kokJU) - use this for custom perks, for stock perks you can follow this: [Quick guide](https://i.imgur.com/jxGr2wc.png)
 - [Fix Perk Lighting](https://www.youtube.com/watch?v=ws7sGeGJC90)
@@ -206,6 +205,10 @@ Installing Mod Tools
 **Finishing Touches**
 - [Overall Ending Lighting - Lookup/Look Up Table (LUT)](https://www.youtube.com/watch?v=p6iXtx50bxI)[Alternative](https://www.youtube.com/watch?v=qdMpt3lpFic)
 - [Custom Loading &amp; Mission Briefing Screen](https://www.youtube.com/watch?v=NcPNAU6pd18)
+
+**Debugging Issues**
+- [Wallbuy 0 Zero Bug Fix (Prevent Restarts making wallbuys broken)](https://github.com/IceGrenade/bo3/blob/master/bugfixes/wallbuy0.md) 
+- [Violent Shaking When Repairing Barriers](https://github.com/IceGrenade/bo3/blob/master/bugfixes/shakingbarrierrepair.md)
 
 **Radiant Black - Keyboard Shortcuts**
 
