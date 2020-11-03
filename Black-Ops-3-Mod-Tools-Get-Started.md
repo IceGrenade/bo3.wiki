@@ -196,6 +196,7 @@ Installing Mod Tools
 - [Making Weapon Animations](https://www.youtube.com/watch?v=eY23OxR0tmM)
 - [Installing JBird&#39;s Claymores](https://www.youtube.com/watch?v=iYP_CdMhwG4)
 - [Change Zombie Models](https://www.youtube.com/watch?v=Bok8SDCi3Ko)
+    - [Parasites & Meatballs](https://www.t7mods.com/viewtopic.php?t=54)
 - [Custom Music](https://www.youtube.com/watch?v=DSHAdF9QmYY) // [Custom Announcer Quotes](https://www.youtube.com/watch?v=mtLMxF1fO9k) // [Custom Round Change Music](https://www.youtube.com/watch?v=orzsILSrakw)
 - [Custom Shaders](https://www.youtube.com/watch?v=rPbqK2rTL8Y) // [Alternate Guide](https://www.youtube.com/watch?v=-xzYh_hMnmU) // [Alternate Guide](https://www.youtube.com/watch?v=Rq6cYAy4goQ) // [D-Pad HUD Setup](https://www.youtube.com/watch?v=KIXYxYd29NY)
 - [Custom Perk Machine Models](https://www.youtube.com/watch?v=o-kA9BjZu2Y)
