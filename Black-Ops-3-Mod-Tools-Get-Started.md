@@ -173,6 +173,7 @@ Installing Mod Tools
 - [Buildable Rocket Shield](https://www.youtube.com/watch?v=Q7ZnEHDBEF0)
 - [Buildable Power Switch](https://www.youtube.com/watch?v=e8Mm__q0UrM)
 - [Buyable Power-up](https://www.youtube.com/watch?v=qAacWF_HC5o)
+   - [Powerups Pack](https://www.t7mods.com/viewtopic.php?f=21&t=49&p=494#p494)
 - [Keycard Doors](https://www.youtube.com/watch?v=rriF0shBGOI)
 - [Making FX that damages players](https://www.youtube.com/watch?v=zIUkoXn7HlI)
 - [Growing Soul Boxes](https://www.youtube.com/watch?v=dFrosh78ipg)
