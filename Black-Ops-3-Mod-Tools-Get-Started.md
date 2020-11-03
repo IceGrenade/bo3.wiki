@@ -302,6 +302,24 @@ You can find all keybinds in the Key Binding Window with Ctrl+K, either type in 
 See a full tutorial on keybinds 
 [IceGrenade Keybind Master Video](https://www.youtube.com/watch?v=TFK5pxKNVUU)
 
+The Following Section has been taken from [The Official Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=770558798)
+
+**RAM consumption values from an internal test**
+Open Radiant with no map loaded, model and texture browser closed
+Base Mod Tools installation: 950MB
+With additional assets installed: 950MB
+Open Radiant with no map loaded, open Model and Texture browser and start scrolling through both
+Base Mod Tools installation: 6.5GB-7.5GB
+With additional assets installed: 6.5GB-8.5GB
+Open Radiant with no map loaded, open Model and Texture browser and scroll through all model assets
+Base Mod Tools installation: 9GB
+With additional assets installed: 13GB
+Open Radiant with ZM_Giant open, open Model and Texture browser and scroll through all model assets
+Base Mod Tools installation: 12GB
+With additional assets installed: 19GB
+
+With this information and personal experience, I can recommend a minimum of 16GB to work on most projects. For larger projects a minimum of 32GB RAM is recommended. You can reduce the amount of RAM required by taking advantage of cubic clipping, prefabs and other resource management tools within Radiant.
+
 Additional Support with Modding
 **YouTube Channels**
 - [IceGrenade](https://www.youtube.com/channel/UCJ_8W98N-a4Ixb0swodTjwA)
