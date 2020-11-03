@@ -76,8 +76,6 @@ Installing Mod Tools
 
 # **TUTORIALS**
 
-**HAVING RADIANT OPEN USES ABOUT 8GB OF RAM**
-
 - [Mod Tools Basics](https://www.youtube.com/watch?v=tj7guP_ZeUI)
 - [Fixing &quot;Clientfield Mismatch&quot; Error](https://www.youtube.com/watch?v=PPF-Nl-J0to)
 - [Fixing &quot;BrushModel&quot; Error](https://www.youtube.com/watch?v=aKqQy01AIno)
