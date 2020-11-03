@@ -31,6 +31,7 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 ## Discord Groups for the Mod Tools
 * [Zombie Gaming Community Mod Tools](https://tinyurl.com/zgcdiscord)
 * [Black Ops 3 Mod Tools](https://discordapp.com/invite/cp6AVNt)
+* [T7Mods](https://discord.gg/CECHjvPJ4n)
 ***
 ## Useful Third-party Tools for Mod Tools
 * [Audacity - Making/Editing Sounds](https://www.audacityteam.org/download/)
