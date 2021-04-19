@@ -20,7 +20,7 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 * [51 Vids - UpTownPapi25 Tutorials](https://www.youtube.com/watch?v=lsM6zXcjWHg&list=PL2stfqrE_jkHz050mFt1_zBptvYxpkHhi)
 * [104 Vids - UpTownPapi25 Tutorials2](https://www.youtube.com/watch?v=Mk9gCgRDLrg&list=PL2stfqrE_jkHPv2tn8dXEhR3ZNK9G8opx)
 * [17 Vids - CabCon Tutorials](https://www.youtube.com/watch?v=ijZBObv4T8c&list=PL5TLSkukrA-ifDQLiX1KYfhHTIA5-ciNE)
-* [9 Vids - LogicalEdits Tutorials](https://www.youtube.com/watch?v=SP-VMhG6s-U&list=PL8ZYWfuOEBcFei3BWho1Bif5dCN4iEUoO)
+* [12 Vids - LogicalEdits Tutorials](https://www.youtube.com/watch?v=SP-VMhG6s-U&list=PL8ZYWfuOEBcFei3BWho1Bif5dCN4iEUoO)
 * [28 Vids - Mappers United Tutorials](https://www.3dmappers.com/tutorials-collection/category/14-black-radiant)
 * [34 Vids - Wakka Tutorials](https://www.youtube.com/watch?v=x8cMkTSgCoI&list=PLsRDR3cRTp1KmXEwBzuv7q2BTHu9wZmvL)
 * [8 Vids - MadGaz Tutorials](https://www.youtube.com/watch?v=XaNMkZfm2Xs&list=PLriKbJqfh9q9W_r5kTJ6h4dL9PphYezFh)
