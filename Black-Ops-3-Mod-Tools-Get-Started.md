@@ -53,7 +53,7 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 ***
 If you would like to add to these lists please inform IceGrenade on Discord. [ZGC Discord](tinyurl.com/zgcdiscord)
 ***
-## Mod Tools Mega Thread
+## Mod Tools Mega Thread (Press Ctrl+F to search for specific content)
 
 **Getting Started**
 
