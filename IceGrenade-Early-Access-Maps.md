@@ -1,3 +1,6 @@
+This page is now deprecated. New Location: https://icegrenade.co.uk/maps
+
+
 How do some people have early access to IceGrenade maps?
 
 Ice's YouTube Members get Early Access as a Thank you for supporting the channel
