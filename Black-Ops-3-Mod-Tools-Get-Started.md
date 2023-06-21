@@ -46,7 +46,7 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 * [ShareX - Alternative to Gyazo, more features](https://getsharex.com/)
 * [CoDMayaTools - Maya Export in Bo3 format](https://github.com/LunaRyuko/CoDMayaTools/releases/download/2.9/CoDMayaTools-2.9.0.zip)
 * [Zeus - Converting Geo to Models](https://scobalula.github.io/wiki/black_ops_3/zeus_bsp_converter.html)
-*[Hydrax](https://github.com/Scobalula/HydraX)
+* [Hydrax](https://github.com/Scobalula/HydraX)
 ***
 ## Other Useful Links
 * [Mappers United Website (Variety of Info)](https://www.3dmappers.com/)
