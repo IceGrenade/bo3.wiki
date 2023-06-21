@@ -1,6 +1,7 @@
 Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 
 ## Black Ops 3 Wiki's
+* [T7 Wiki](https://www.t7wiki.com/)
 * [Reddit Super Mod Guide /Outdated, use this page instead(Massive)](https://www.reddit.com/r/CODZombies/comments/58nbvq/black_ops_3_mod_tools_super_guide/)
 * [Ardivee Wiki (Small)](https://wiki.ardivee.com/)
 * [Zeroy Wiki (Large)](https://wiki.zeroy.com/index.php?title=CODBO3)
