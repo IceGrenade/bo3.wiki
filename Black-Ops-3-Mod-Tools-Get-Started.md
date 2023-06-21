@@ -13,7 +13,8 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 
 ***
 ## Video Learning Archive for Mod Tools Tutorials
-* [57 Vids - IceGrenade Tutorials](https://www.youtube.com/watch?v=kuFJfrmC0TQ&list=PLJUw4s6xsIa6IUFXryOTk0y6maz3luh77)
+* [60 Vids - IceGrenade Tutorials](https://www.youtube.com/watch?v=kuFJfrmC0TQ&list=PLJUw4s6xsIa6IUFXryOTk0y6maz3luh77)
+* [5 Vids - IceGrenade Scripting Tutorials](https://www.youtube.com/playlist?list=PLJUw4s6xsIa6VAGOypOwTozG-2Rr9L8kL)
 * [79 Vids - ZeRoY Tutorials](https://www.youtube.com/watch?v=EJDRrlPO4io&list=PLtoqX1PLgwUOhbLeUQZm3XSZ9-7bl1ZvR)
 * [34 Vids - JBird Tutorials](https://www.youtube.com/watch?v=tj7guP_ZeUI&list=PLnt_Nobu89HtwqIkEtRt4zj6RC_s-_f2q)
 * [9 Vids - GAM3VIDZ Tutorials](https://www.youtube.com/watch?v=mK4liARxtP0&list=PLwlA8xZdjWAhxZCZL0K2717ALymHUGjVA)
