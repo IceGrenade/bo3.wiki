@@ -15,6 +15,7 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 ## Video Learning Archive for Mod Tools Tutorials
 * [60 Vids - IceGrenade Tutorials](https://www.youtube.com/watch?v=kuFJfrmC0TQ&list=PLJUw4s6xsIa6IUFXryOTk0y6maz3luh77)
 * [5 Vids - IceGrenade Scripting Tutorials](https://www.youtube.com/playlist?list=PLJUw4s6xsIa6VAGOypOwTozG-2Rr9L8kL)
+* [14 Vids - LogicalEdits Tutorials](https://www.youtube.com/watch?v=XjPirs0Miuo&list=PL8ZYWfuOEBcHAqhwGwIkTwUFncqUkVQiX)
 * [79 Vids - ZeRoY Tutorials](https://www.youtube.com/watch?v=EJDRrlPO4io&list=PLtoqX1PLgwUOhbLeUQZm3XSZ9-7bl1ZvR)
 * [34 Vids - JBird Tutorials](https://www.youtube.com/watch?v=tj7guP_ZeUI&list=PLnt_Nobu89HtwqIkEtRt4zj6RC_s-_f2q)
 * [9 Vids - GAM3VIDZ Tutorials](https://www.youtube.com/watch?v=mK4liARxtP0&list=PLwlA8xZdjWAhxZCZL0K2717ALymHUGjVA)
@@ -22,7 +23,6 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 * [51 Vids - UpTownPapi25 Tutorials](https://www.youtube.com/watch?v=lsM6zXcjWHg&list=PL2stfqrE_jkHz050mFt1_zBptvYxpkHhi)
 * [104 Vids - UpTownPapi25 Tutorials2](https://www.youtube.com/watch?v=Mk9gCgRDLrg&list=PL2stfqrE_jkHPv2tn8dXEhR3ZNK9G8opx)
 * [17 Vids - CabCon Tutorials](https://www.youtube.com/watch?v=ijZBObv4T8c&list=PL5TLSkukrA-ifDQLiX1KYfhHTIA5-ciNE)
-* [12 Vids - LogicalEdits Tutorials](https://www.youtube.com/watch?v=SP-VMhG6s-U&list=PL8ZYWfuOEBcFei3BWho1Bif5dCN4iEUoO)
 * [28 Vids - Mappers United Tutorials](https://www.3dmappers.com/tutorials-collection/category/14-black-radiant)
 * [34 Vids - Wakka Tutorials](https://www.youtube.com/watch?v=x8cMkTSgCoI&list=PLsRDR3cRTp1KmXEwBzuv7q2BTHu9wZmvL)
 * [8 Vids - MadGaz Tutorials](https://www.youtube.com/watch?v=XaNMkZfm2Xs&list=PLriKbJqfh9q9W_r5kTJ6h4dL9PphYezFh)
