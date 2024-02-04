@@ -50,6 +50,7 @@ Welcome to Black Ops 3 Mod Tools Resources (Wiki's Tutorials) Get Started!
 ***
 ## Other Useful Links
 * [DevRaw - Download Bo3 Assets & More](https://www.devraw.net/)
+* [Kingslayer Kyle Assets](https://sites.google.com/view/kingslayerkyle)
 * [UGX-Mods Website](https://steamcommunity.com/linkfilter/?url=http://ugx-mods.com/forum/index.php)
 * [ModMe Forums/Wiki/Tools](https://modme.co)
 * [MakeCents Website (Variety of Info)](https://sites.google.com/site/makecentsgaming/home)
